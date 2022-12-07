@@ -4,7 +4,5 @@
 * Meeting Notes and Records
 * Administrator Guide 
 * User Guide
-* Explanation of Functions
-* SRS and Analysis Documents
 
 
