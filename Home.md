@@ -1,4 +1,4 @@
-# Welcome to the Time-Report-Web wiki!
+# Welcome to the Time-Report-Web Wiki!
 
 ## Wiki Pages
 * Meeting Notes and Records
